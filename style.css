@@ -18,3 +18,8 @@ nav a {
 main {
     padding: 20px;
 }
+
+.small-image {
+  width: 300px;
+  height: auto;
+}
